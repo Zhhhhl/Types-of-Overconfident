@@ -8,7 +8,12 @@ for source in \
   checks/Applications.lean \
   checks/Axioms.lean \
   checks/LiteratureAxioms.lean \
-  checks/FeedbackDesignAxioms.lean
+  checks/FeedbackDesignAxioms.lean \
+  checks/NoisyBenchmarkAxioms.lean \
+  checks/PeerBenchmarkAxioms.lean \
+  checks/ConditionalCoverageAxioms.lean \
+  checks/WidthRepairAxioms.lean \
+  checks/PolicyComparisonAxioms.lean
 do
   printf 'Checking %s\n' "$source"
   lake env lean -DwarningAsError=true "$source"
